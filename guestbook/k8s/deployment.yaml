@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/내아이디/guestbook:v1
+          image: ghcr.io/gwonsungjae/guestbook:v1
           ports:
             - containerPort: 5000
